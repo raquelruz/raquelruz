@@ -6,11 +6,7 @@
 
 </div>
 
-<br/>
-
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2200&pause=900&color=F5A17E&center=true&vCenter=true&width=650&height=50&lines=Create.+Design.+Code.+Repeat.;Create+digital+experiences.;Design+with+purpose.;Code+with+creativity.;Build+something+meaningful." alt="Create. Design. Code. Repeat."/>
-
-<br/>
 
 <a href="https://raquelruzdev.vercel.app/">
 <img src="https://img.shields.io/badge/PORTFOLIO-EE8290?style=for-the-badge&logo=vercel&logoColor=21151F"/>
@@ -143,13 +139,11 @@ An interactive digital CV combining frontend development and visual design to pr
 
 <sub>TECHNOLOGIES & TOOLS I WORK WITH</sub>
 
-<br/><br/>
-
 <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,git,github,vscode,figma&theme=dark" alt="Technology stack"/>
 
-<br/><br/>
+<br/>
 
-<img src="https://img.shields.io/badge/CURRENTLY_LEARNING-TypeScript-F5A17E?style=flat-square&labelColor=352431"/>
+<img src="https://img.shields.io/badge/CURRENTLY_SEEKING_NEW_OPPORTUNITIES-TypeScript-F5A17E?style=flat-square&labelColor=352431"/>
 
 </div>
 
@@ -160,8 +154,6 @@ An interactive digital CV combining frontend development and visual design to pr
 ### ✦ LET'S CONNECT ✦
 
 **Good ideas are even better when we build them together.**
-
-<br/>
 
 <a href="https://www.linkedin.com/in/raquel-ruiz-lopez/">
 <img src="https://img.shields.io/badge/LINKEDIN-EE8290?style=for-the-badge&logo=linkedin&logoColor=21151F"/>
