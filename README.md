@@ -8,6 +8,8 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2200&pause=900&color=F5A17E&center=true&vCenter=true&width=650&height=50&lines=Create.+Design.+Code.+Repeat.;Create+digital+experiences.;Design+with+purpose.;Code+with+creativity.;Build+something+meaningful." alt="Create. Design. Code. Repeat."/>
 
+<br />
+
 <a href="https://raquelruzdev.vercel.app/">
 <img src="https://img.shields.io/badge/PORTFOLIO-EE8290?style=for-the-badge&logo=vercel&logoColor=21151F"/>
 </a>
