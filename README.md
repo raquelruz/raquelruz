@@ -1,19 +1,8 @@
 <div align="center">
 
-<div align="center">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&section=header&text=RAQUEL%20RUZ&fontSize=65&fontColor=FFF3F0&fontAlignY=40&fontFamily=Montserrat&desc=FULL%20STACK%20DEVELOPER%20%20%2F%2F%20CREATIVE%20MIND&descSize=16&descColor=FFF0D8&descAlignY=60&color=0:352431,25:9D4967,55:EE8290,80:F5A17E,100:F6CB72" alt="Raquel Ruz banner"/>
 
-<br/>
-
-<h1>
-  <span>RAQUEL</span>
-  <span> RUZ</span>
-</h1>
-
-<p>
-  <strong>FULL STACK DEVELOPER</strong>
-  &nbsp;·&nbsp;
-  <strong>CREATIVE MIND</strong>
-</p>
+</div>
 
 <br/>
 
