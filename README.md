@@ -301,16 +301,16 @@ Building stronger foundations in typed application development.
 
 <br/><br/>
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&bg_color=080D18&title_color=63DFFF&icon_color=63DFFF&text_color=DCE9F5&ring_color=00BCEB&include_all_commits=true"/>
+<a href="https://github.com/raquelruz">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=raquelruz&show_icons=true&hide_border=true&bg_color=080D18&title_color=63DFFF&icon_color=63DFFF&text_color=DCE9F5&ring_color=00BCEB&include_all_commits=true"/>
 </a>
 <a href="https://github.com/raquelruz">
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&bg_color=080D18&title_color=63DFFF&text_color=DCE9F5"/>
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=raquelruz&layout=compact&hide_border=true&bg_color=080D18&title_color=63DFFF&text_color=DCE9F5"/>
 </a>
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&hide_border=true&background=080D18&ring=00BCEB&fire=63DFFF&currStreakLabel=63DFFF&sideLabels=DCE9F5&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8294AA" alt="GitHub streak"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=raquelruz&hide_border=true&background=080D18&ring=00BCEB&fire=63DFFF&currStreakLabel=63DFFF&sideLabels=DCE9F5&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8294AA" alt="GitHub streak"/>
 
 </div>
 
