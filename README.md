@@ -1,6 +1,19 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=230&color=0:EE8290,45:F5A17E,100:F6CB72&text=RAQUEL%20RUZ&fontSize=76&fontColor=21151F&fontAlignY=42&desc=FULL%20STACK%20DEVELOPER%20%20%2F%2F%20CREATIVE%20MIND&descSize=17&descColor=39202A&descAlignY=65" alt="Raquel Ruz"/>
+<div align="center">
+
+<br/>
+
+<h1>
+  <span>RAQUEL</span>
+  <span> RUZ</span>
+</h1>
+
+<p>
+  <strong>FULL STACK DEVELOPER</strong>
+  &nbsp;·&nbsp;
+  <strong>CREATIVE MIND</strong>
+</p>
 
 <br/>
 
